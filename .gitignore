@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Debug files
+debug_*.html
+debug_*.png
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test results
+*.json
+mcp_verification_result.md
+codemap_test_result.txt

@@ -1,0 +1,14 @@
+[project]
+name = "deepwiki-mcp"
+version = "0.1.0"
+description = "MCP server for DeepWiki using Playwright"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp",
+    "playwright",
+    "beautifulsoup4"
+]
+
+[project.scripts]
+deepwiki-mcp = "deepwiki_mcp.server:main"
