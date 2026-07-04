@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/wdabliu-mcpdeepwiki-badge.png)](https://mseep.ai/app/wdabliu-mcpdeepwiki)
+
 # 🔍 DeepWiki MCP Server
 
 Servidor MCP (Model Context Protocol) que permite consultar repositorios de GitHub usando [DeepWiki](https://deepwiki.com). Extrae respuestas estructuradas con texto explicativo y bloques de código fuente referenciados.
